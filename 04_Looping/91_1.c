@@ -3,15 +3,19 @@
 int main(void){
     int no;
     do{
-        prontf("個数を入力せよ。:");
+        printf("個数を入力せよ。:");
         scanf("%d",&no);
-        if(no<0){
-            printf("0以下は入力しないで");
+        if(no<=0){
+            printf("0以下は入力しないで\n");
         }
-    }while(no>=0);
-    if(no%2){
-        do{
-            
+    }while(no<=0);
+    for(int i=0;i<no;i++){
+        if(i%2==0){
+            printf("+");
+        }else{
+            printf("-");
         }
     }
+    printf("\n");
+    return 0;
 }

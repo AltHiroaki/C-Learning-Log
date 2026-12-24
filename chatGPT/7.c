@@ -1,6 +1,6 @@
 //練習2: 関数 swap を作成し、2つの整数の値を交換するプログラムを書いてみてください（ポインタを使います）。
 #include <stdio.h>
-int swap(int *a,int *b){
+void swap(int *a,int *b){
     int temp = *a;
     *a=*b;
     *b=temp;
