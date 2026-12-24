@@ -1,10 +1,10 @@
-//85.c��o����ł͂Ȃ��P����J�E���g�A�b�v����
-//���͂��ꂽ�l��0�ȉ��ł���Ƃ��́A�J�Ƃ��s��Ȃ�
+//85.cをoからではなく１からカウントアップする
+//入力された値が0以下であるときは、開業を行わない
 #include <stdio.h>
 int main(void){
     int no;
     int cnt=1;
-    printf("��������͂���񂾂�:");scanf("%d",&no);
+    printf("整数を入力するんだな:");scanf("%d",&no);
     if(no>=0){
         while (cnt<=no)
         {

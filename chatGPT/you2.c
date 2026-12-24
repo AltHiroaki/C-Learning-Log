@@ -8,8 +8,8 @@ int subaru2(int x,int y){
 }
 int main(void){
     int a,count;
-    printf("a‚ğcount‰ñ‘«‚µ‚Ü‚·!");
+    printf("aã‚’countå›è¶³ã—ã¾ã™!");
     printf("a:");scanf("%d",&a);
     printf("count:");scanf("%d",&count);
-    printf("a‚ğcount‰ñ‘«‚µ‚½“z‚Í%d‚Å‚·I",subaru2(a,count));
+    printf("aã‚’countå›è¶³ã—ãŸå¥´ã¯%dã§ã™ï¼",subaru2(a,count));
     }

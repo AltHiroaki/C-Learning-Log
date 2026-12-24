@@ -2,57 +2,57 @@
 
 #define SIZE 3
 
-// ƒOƒ[ƒoƒ‹•Ï”
-char board[SIZE][SIZE]; // ƒQ[ƒ€ƒ{[ƒh
+// ã‚°ãƒ­ãƒ¼ãƒãƒ«å¤‰æ•°
+char board[SIZE][SIZE]; // ã‚²ãƒ¼ãƒ ãƒœãƒ¼ãƒ‰
 
-// ƒvƒƒgƒ^ƒCƒvéŒ¾
+// ãƒ—ãƒ­ãƒˆã‚¿ã‚¤ãƒ—å®£è¨€
 void initializeBoard();
 void displayBoard();
 int checkWin();
 int isBoardFull();
 void playerMove(int player);
 
-// ƒƒCƒ“ŠÖ”
+// ãƒ¡ã‚¤ãƒ³é–¢æ•°
 int main() {
-    int player = 1;  // ƒvƒŒƒCƒ„[1‚©‚çƒXƒ^[ƒg
-    int winner = 0;  // 0‚ÍƒQ[ƒ€‚ª‘±s’†A1‚ÍƒvƒŒƒCƒ„[1‚ÌŸ‚¿A2‚ÍƒvƒŒƒCƒ„[2‚ÌŸ‚¿
+    int player = 1;  // ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼1ã‹ã‚‰ã‚¹ã‚¿ãƒ¼ãƒˆ
+    int winner = 0;  // 0ã¯ã‚²ãƒ¼ãƒ ãŒç¶šè¡Œä¸­ã€1ã¯ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼1ã®å‹ã¡ã€2ã¯ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼2ã®å‹ã¡
 
-    initializeBoard(); // ƒ{[ƒh‚ğ‰Šú‰»
+    initializeBoard(); // ãƒœãƒ¼ãƒ‰ã‚’åˆæœŸåŒ–
 
     while (!winner && !isBoardFull()) {
-        displayBoard();  // ƒ{[ƒh‚ğ•\¦
-        playerMove(player);  // ƒvƒŒƒCƒ„[‚Ì“®‚«
+        displayBoard();  // ãƒœãƒ¼ãƒ‰ã‚’è¡¨ç¤º
+        playerMove(player);  // ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å‹•ã
 
-        winner = checkWin();  // ŸÒ‚ğŠm”F
+        winner = checkWin();  // å‹è€…ã‚’ç¢ºèª
 
-        // ŸÒ‚ªŒˆ‚Ü‚ç‚È‚¯‚ê‚ÎƒvƒŒƒCƒ„[Œğ‘ã
+        // å‹è€…ãŒæ±ºã¾ã‚‰ãªã‘ã‚Œã°ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼äº¤ä»£
         if (!winner) {
             player = (player == 1) ? 2 : 1;
         }
     }
 
-    displayBoard(); // ÅI“I‚Èƒ{[ƒh‚ğ•\¦
+    displayBoard(); // æœ€çµ‚çš„ãªãƒœãƒ¼ãƒ‰ã‚’è¡¨ç¤º
 
     if (winner) {
-        printf("ƒvƒŒƒCƒ„[ %d ‚ÌŸ‚¿‚Å‚·!\n", winner);
+        printf("ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ %d ã®å‹ã¡ã§ã™!\n", winner);
     } else {
-        printf("ˆø‚«•ª‚¯‚Å‚·!\n");
+        printf("å¼•ãåˆ†ã‘ã§ã™!\n");
     }
 
     return 0;
 }
 
-// ƒ{[ƒh‚ğ‰Šú‰»
+// ãƒœãƒ¼ãƒ‰ã‚’åˆæœŸåŒ–
 void initializeBoard() {
     int i, j;
     for (i = 0; i < SIZE; i++) {
         for (j = 0; j < SIZE; j++) {
-            board[i][j] = ' ';  // ‹ó‚Ìó‘Ô
+            board[i][j] = ' ';  // ç©ºã®çŠ¶æ…‹
         }
     }
 }
 
-// ƒ{[ƒh‚ğ•\¦
+// ãƒœãƒ¼ãƒ‰ã‚’è¡¨ç¤º
 void displayBoard() {
     printf("\n");
     for (int i = 0; i < SIZE; i++) {
@@ -70,38 +70,38 @@ void displayBoard() {
     printf("\n");
 }
 
-// ƒvƒŒƒCƒ„[‚Ì“®‚«
+// ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®å‹•ã
 void playerMove(int player) {
     int row, col;
     char symbol = (player == 1) ? 'X' : 'O';
 
     do {
-        printf("ƒvƒŒƒCƒ„[ %d (%c) ‚Ì”Ô‚Å‚·Bs(1-3)‚Æ—ñ(1-3)‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢: ", player, symbol);
+        printf("ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ %d (%c) ã®ç•ªã§ã™ã€‚è¡Œ(1-3)ã¨åˆ—(1-3)ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„: ", player, symbol);
         scanf("%d %d", &row, &col);
-        row--;  // ƒCƒ“ƒfƒbƒNƒX‚É‡‚í‚¹‚é
+        row--;  // ã‚¤ãƒ³ãƒ‡ãƒƒã‚¯ã‚¹ã«åˆã‚ã›ã‚‹
         col--;
     } while (row < 0 || row >= SIZE || col < 0 || col >= SIZE || board[row][col] != ' ');
 
     board[row][col] = symbol;
 }
 
-// Ÿ—˜ğŒ‚ÌŠm”F
+// å‹åˆ©æ¡ä»¶ã®ç¢ºèª
 int checkWin() {
-    // s‚ÌŠm”F
+    // è¡Œã®ç¢ºèª
     for (int i = 0; i < SIZE; i++) {
         if (board[i][0] == board[i][1] && board[i][1] == board[i][2] && board[i][0] != ' ') {
             return (board[i][0] == 'X') ? 1 : 2;
         }
     }
 
-    // —ñ‚ÌŠm”F
+    // åˆ—ã®ç¢ºèª
     for (int i = 0; i < SIZE; i++) {
         if (board[0][i] == board[1][i] && board[1][i] == board[2][i] && board[0][i] != ' ') {
             return (board[0][i] == 'X') ? 1 : 2;
         }
     }
 
-    // ‘ÎŠpü‚ÌŠm”F
+    // å¯¾è§’ç·šã®ç¢ºèª
     if (board[0][0] == board[1][1] && board[1][1] == board[2][2] && board[0][0] != ' ') {
         return (board[0][0] == 'X') ? 1 : 2;
     }
@@ -110,10 +110,10 @@ int checkWin() {
         return (board[0][2] == 'X') ? 1 : 2;
     }
 
-    return 0; // ŸÒ‚È‚µ
+    return 0; // å‹è€…ãªã—
 }
 
-// ƒ{[ƒh‚ª–”t‚©‚Ç‚¤‚©Šm”F
+// ãƒœãƒ¼ãƒ‰ãŒæº€æ¯ã‹ã©ã†ã‹ç¢ºèª
 int isBoardFull() {
     for (int i = 0; i < SIZE; i++) {
         for (int j = 0; j < SIZE; j++) {
@@ -122,5 +122,5 @@ int isBoardFull() {
             }
         }
     }
-    return 1; // –”t
+    return 1; // æº€æ¯
 }

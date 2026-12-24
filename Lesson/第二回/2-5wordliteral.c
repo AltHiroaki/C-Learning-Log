@@ -4,7 +4,7 @@ int main(){
 	printf("Enter number:");
 	scanf("%d",&a);
 	while (a>=21 || a<=9){
-		printf("‚à‚¤ˆê“x“ü—Í‚µ‚Ä‚­‚¾‚³‚¢:\n");
+		printf("ã‚‚ã†ä¸€åº¦å…¥åŠ›ã—ã¦ãã ã•ã„:\n");
 		scanf("%d",&a);
 	}
 	while (count<a*2) {

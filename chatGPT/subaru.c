@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(void){
     int a;
-    printf("‚±‚ñ‚É‚¿‚ÍIa‚ğ“ü—Í‚µ‚Ä‚­‚ê‚é‚©‚È");
+    printf("ã“ã‚“ã«ã¡ã¯ï¼aã‚’å…¥åŠ›ã—ã¦ãã‚Œã‚‹ã‹ãª");
     scanf("%d",&a);
     printf("%d",a*a);
     return 0;

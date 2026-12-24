@@ -7,14 +7,14 @@ int main(void){
     int sum2=0;
     while(1){
         int x;
-        printf("ƒf[ƒ^‚ğ“ü—Í‚¹‚æ,%d”Ô–Ú",i);
+        printf("ãƒ‡ãƒ¼ã‚¿ã‚’å…¥åŠ›ã›ã‚ˆ,%dç•ªç›®",i);
         scanf("%d",&x);
         if (x==0){
             ave=sum/(i-1);
             ave2=sum2/(i-1);
             int ave3;
             ave3=ave2-(ave*ave);
-            printf("•½‹Ï‚Í%d‚ÅA•W€•Î·‚Í%d‚Å‚·B",ave,ave3);
+            printf("å¹³å‡ã¯%dã§ã€æ¨™æº–åå·®ã¯%dã§ã™ã€‚",ave,ave3);
             break;
         }
         sum+=x;

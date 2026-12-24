@@ -11,6 +11,6 @@
     }
     int main(){
         double r;
-        printf("‰~‚Ì”¼Œa‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢B:");scanf("%lf",&r);
-        printf("‰~‚Ì–ÊÏ‚Í%.5lf‚ÅAüˆÍ‚Ì’·‚³‚Í%.5lf‚Å‚·I",circle_area(r),circle_circumference(r));
+        printf("å††ã®åŠå¾„ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚:");scanf("%lf",&r);
+        printf("å††ã®é¢ç©ã¯%.5lfã§ã€å‘¨å›²ã®é•·ã•ã¯%.5lfã§ã™ï¼",circle_area(r),circle_circumference(r));
     }

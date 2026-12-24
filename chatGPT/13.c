@@ -1,14 +1,15 @@
 #include <stdio.h>
-int gcc(int x,int y){
+int gcd(int x,int y){
     if(y==0){
-    }else if(y>0){
-        return 
+        return x<0 ? -x : x;
+    }else{
+        return gcd(y,x%y);
     }
 }
 int main(){
     int a;
     int b;
-    printf("Å‘åŒö–ñ”‚ğo‚µ‚½‚¢‚æ‚Ë");
-    printf("®”a:");scanf("%d",&a);    printf("®”b:");scanf("%d",&b);
-    printf("Å‘åŒö–ñ”‚Í%d‚Å‚·I",gcc(a,b))
+    printf("æœ€å¤§å…¬ç´„æ•°ã‚’å‡ºã—ãŸã„ã‚ˆã­");
+    printf("æ•´æ•°a:");scanf("%d",&a);    printf("æ•´æ•°b:");scanf("%d",&b);
+    printf("æœ€å¤§å…¬ç´„æ•°ã¯%dã§ã™ï¼",gcd(a,b));
 }

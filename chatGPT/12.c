@@ -1,15 +1,18 @@
 #include <stdio.h>
 int sum(int n){
     if(n==0){
-        return 1;
-    }else if(n>0){
-        return n*sum(n-1);
-        
+        return 0;
+    }else{
+        return n+sum(n-1);
     }
 }
 int main(){
     int n;
-    printf("1‚©‚çn‚Ü‚Å‚Ì‡Œv‚ğ•\¦‚µ‚¿‚á‚¤‚æI");
+    printf("1ã‹ã‚‰nã¾ã§ã®åˆè¨ˆã‚’è¡¨ç¤ºã—ã¡ã‚ƒã†ã‚ˆï¼");
     printf("n:");scanf("%d",&n);
-    printf("‡Œv:%d",sum(n));
+    if(n<0){
+        printf("0ä»¥ä¸Šã®æ•´æ•°ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„");
+        return 0;
+    }
+    printf("åˆè¨ˆ:%d",sum(n));
 }

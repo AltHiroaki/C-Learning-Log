@@ -1,8 +1,8 @@
-//У╟В▌НЮВёВ╛РФВ╛Вп*ВЁШAС▒Х\Ож
+//шкнуБ┐ш╛╝уВУуБацХ░уБауБС*уВТщАгч╢Ъшбичд║
 #include <stdio.h>
 int main(void){
     int no;
-    printf("Р│В╠РоРФ:");scanf("%d",&no);
+    printf("цнгуБоцХ┤цХ░:");scanf("%d",&no);
     while (no-->0)
     {
         putchar('*');

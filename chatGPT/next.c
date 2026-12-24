@@ -1,4 +1,4 @@
 #include <stdio.h>
 int main(void){
-    printf("„‚Ü[‚Â[‚í")
+    printf("ç§ã¾ãƒ¼ã¤ãƒ¼ã‚");
 }

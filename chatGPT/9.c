@@ -1,26 +1,23 @@
-//–â‘è: ”’l‚ª‹ô”‚©Šï”‚©‚ğ”»’è‚·‚éŠÖ”
+//å•é¡Œ: æ•°å€¤ãŒå¶æ•°ã‹å¥‡æ•°ã‹ã‚’åˆ¤å®šã™ã‚‹é–¢æ•°
 #include <stdio.h>
+// å¶æ•°ãªã‚‰0ã€å¥‡æ•°ãªã‚‰1ã‚’è¿”ã™
 int super(int x1){
-    int k,g;
-    k=Šï”;
-    g=‹ô”;
     switch (x1%2)
     {
-    case 0:return g
-        break;
-    
-    default: return k
-        break;
+    case 0:
+        return 0;
+    default:
+        return 1;
     }
 }
 int main(void){
     int a;
-    printf("1‚Â‚Ì®”‚ğ“ü—Í‚µ‚ÄŒ©‚¹‚æB");
-    printf("®”a:");scanf("%d",&a);
-    if(super(x1)=0){
-        printf("‚±‚Ì”‚Í‹ô”‚Å‚·I");
+    printf("1ã¤ã®æ•´æ•°ã‚’å…¥åŠ›ã—ã¦è¦‹ã›ã‚ˆã€‚");
+    printf("æ•´æ•°a:");scanf("%d",&a);
+    if(super(a)==0){
+        printf("ã“ã®æ•°ã¯å¶æ•°ã§ã™ï¼");
     }else{
-        printf("ƒRƒmƒJƒYƒnƒLƒXƒEƒfƒX");
+        printf("ã‚³ãƒã‚«ã‚ºãƒã‚­ã‚¹ã‚¦ãƒ‡ã‚¹");
     }
     return 0;
 }

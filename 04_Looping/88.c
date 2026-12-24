@@ -1,8 +1,8 @@
-//�w�����ꂽ�ː�����������ǂݍ���ō��v�l�ƕ��ϒl��\��
+//指示された戸数だけ整数を読み込んで合計値と平均値を表示
 #include <stdio.h>
 int main(void){
     int no=0;
-    printf("������͂��Ă��������B:");scanf("%d",&no);
+    printf("個数を入力してください。:");scanf("%d",&no);
     int a=0;
     int sum=0;
     while(a<no)
@@ -13,6 +13,6 @@ int main(void){
         sum=sum+y;
 
     }
-    printf("���v��%d�ŁA",sum);
-    printf("���ς�%.2f�ł�",(double)sum/no);
+    printf("合計は%dで、",sum);
+    printf("平均は%.2fです",(double)sum/no);
 }
