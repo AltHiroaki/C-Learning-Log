@@ -1,7 +1,7 @@
 #include <stdio.h>
 int gcd(int x,int y){
     if(y==0){
-        return x;
+        return x<0 ? -x : x;
     }else{
         return gcd(y,x%y);
     }
