@@ -1,4 +1,4 @@
-//2‚Â‚Ì•Ï”‚Ì’l‚ğ“ü‚ê‘Ö‚¦‚éŠÖ”‚ğì¬
+//2ã¤ã®å¤‰æ•°ã®å€¤ã‚’å…¥ã‚Œæ›¿ãˆã‚‹é–¢æ•°ã‚’ä½œæˆ
 #include <stdio.h>
 void swap(int *x,int *y){
     int temp=*x;
@@ -9,8 +9,8 @@ int main(void){
     int a,b;
     printf("a:");scanf("%d",&a);
     printf("b:");scanf("%d",&b);
-    printf("ŒğŠ·‘O‚Ìa:%db:%d\n",a,b);
+    printf("äº¤æ›å‰ã®a:%db:%d\n",a,b);
     swap(&a,&b);
     
-    printf("ŒğŠ·Œã‚Ìa:%db:%d",a,b);
+    printf("äº¤æ›å¾Œã®a:%db:%d",a,b);
 }

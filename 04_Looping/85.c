@@ -1,8 +1,8 @@
-//�ǂݍ��񂾐����l�܂ŃJ�E���g�A�b�v
+//読み込んだ整数値までカウントアップ
 #include <stdio.h>
 int main(void){
     int no,cnt=0;
-    printf("��������͂��Ă��������B");scanf("%d",&no);
+    printf("整数を入力してください。");scanf("%d",&no);
     while(cnt<=no){
         printf("%d ",cnt++);
     }

@@ -4,10 +4,10 @@ int main(void){
     int i,j;
     for (i=0;i<3;i++){
         for(j=0;j<4;j++){
-        printf("%ds%d—ñ‚Ì”’l‚ð“ü—Í:",i+1,j+1);
+        printf("%dè¡Œ%dåˆ—ã®æ•°å€¤ã‚’å…¥åŠ›:",i+1,j+1);
         scanf("%d",&numbers[i][j]);
     }}
-    //Å‘å’l‚ð‹‚ß‚é
+    //æœ€å¤§å€¤ã‚’æ±‚ã‚ã‚‹
     int max=numbers[0][0],min=numbers[0][0];
     for (i=0;i<3;i++){
         for(j=0;j<4;j++){
@@ -21,5 +21,5 @@ int main(void){
             min=numbers[i][j];
             }
         }
-        printf("Å‘å’l‚Í%d‚ÅAÅ¬’l‚Í%d‚Å‚·B",max,min);
+        printf("æœ€å¤§å€¤ã¯%dã§ã€æœ€å°å€¤ã¯%dã§ã™ã€‚",max,min);
 }

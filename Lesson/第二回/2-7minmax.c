@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
   int num;
-  printf("®”‚Í‰½ŒÂ:");
+  printf("æ•´æ•°ã¯ä½•å€‹:");
   scanf("%d",&num);
 
   int sum=0,max=0;

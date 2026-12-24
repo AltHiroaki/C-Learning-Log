@@ -1,7 +1,7 @@
-//swich文の動作を確認するプログラム
+//swich譁�縺ｮ蜍穂ｽ懊ｒ遒ｺ隱阪☆繧九�励Ο繧ｰ繝ｩ繝
 #include <stdio.h>
 int main(void){
-    printf("整数A:");
+    printf("謨ｴ謨ｰA:");
     int a;
     scanf("%d",&a);
     switch(a){

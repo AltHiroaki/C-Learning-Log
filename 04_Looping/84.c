@@ -1,8 +1,8 @@
-//�ǂݍ��񂾐����l���J�E���g�_�E���i���̂Q�j
+//読み込んだ整数値をカウントダウン（その２）
 #include <stdio.h>
 int main(void){
     int no;
-    printf("���̐�������͂���B");
+    printf("正の整数を入力せよ。");
     scanf("%d",&no);
     while (no>=0)
     {

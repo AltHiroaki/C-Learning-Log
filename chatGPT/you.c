@@ -6,7 +6,7 @@ int subaru(int x,int y){
 }
 int main(void){
     int a,b;
-    printf("®”a:");scanf("%d",&a); 
-    printf("®”b:");scanf("%d",&b);
-    printf("a+b‚Í%d‚Å‚·",subaru(a,b));
+    printf("æ•´æ•°a:");scanf("%d",&a); 
+    printf("æ•´æ•°b:");scanf("%d",&b);
+    printf("a+bã¯%dã§ã™",subaru(a,b));
 }

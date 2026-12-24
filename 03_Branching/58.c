@@ -1,12 +1,12 @@
-//読み込んだ二つの整数値の大きい方の値を表示
+//隱ｭ縺ｿ霎ｼ繧薙□莠後▽縺ｮ謨ｴ謨ｰ蛟､縺ｮ螟ｧ縺阪＞譁ｹ縺ｮ蛟､繧定｡ｨ遉ｺ
 #include <stdio.h>
 int main(void){
     int a,b;
-    printf("数値を入力してください:");scanf("%d",&a); 
-    printf("数値を入力してください:");scanf("%d",&b);
+    printf("謨ｰ蛟､繧貞�･蜉帙＠縺ｦ縺上□縺輔＞:");scanf("%d",&a); 
+    printf("謨ｰ蛟､繧貞�･蜉帙＠縺ｦ縺上□縺輔＞:");scanf("%d",&b);
     if (a>b)
      printf("%d",a);
     else
-     printf("数値が大きいのはbでした%d",b);
+     printf("謨ｰ蛟､縺悟､ｧ縺阪＞縺ｮ縺ｯb縺ｧ縺励◆%d",b);
     return 0;
 }

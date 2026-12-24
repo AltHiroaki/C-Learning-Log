@@ -1,9 +1,9 @@
-//ƒJƒEƒ“ƒgƒAƒbƒv@‚½‚¾‚µ‹ô”‚Ì‚İ
+//ã‚«ã‚¦ãƒ³ãƒˆã‚¢ãƒƒãƒ—ã€€ãŸã ã—å¶æ•°ã®ã¿
 #include <stdio.h>
 int main(void){
     int no;
     int cnt=1;
-    printf("®”‚ğ“ü—Í”’‚â:");scanf("%d",&no);
+    printf("æ•´æ•°ã‚’å…¥åŠ›ç™½ã‚„:");scanf("%d",&no);
     while (cnt<=no)
     {
         if(cnt%2){cnt++;}else{

@@ -6,8 +6,8 @@ int triangle_area(int base,int height){
 }
 int main(){
     int h,b;
-    printf("�O�p�`�̒�ӂ���͂��Ă�������:");scanf("%d",&b);
-    printf("�O�p�`�̍�������͂��Ă�������:");scanf("%d",&h);
-    printf("�O�p�`�̖ʐς�%d�ł��B",triangle_area(b,h));
+    printf("三角形の底辺を入力してください:");scanf("%d",&b);
+    printf("三角形の高さを入力してください:");scanf("%d",&h);
+    printf("三角形の面積は%dです。",triangle_area(b,h));
     
 }

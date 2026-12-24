@@ -2,7 +2,7 @@
 int main(void){
     int no;
     int cnt=2;
-    printf("®”‚ğ“ü—Í”’‚â:");scanf("%d",&no);
+    printf("æ•´æ•°ã‚’å…¥åŠ›ç™½ã‚„:");scanf("%d",&no);
     while (cnt<=no)
     {
         printf("%d ",cnt);

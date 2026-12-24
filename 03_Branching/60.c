@@ -1,11 +1,11 @@
-//�ǂݍ��񂾓�̐����l�̑傫�����Ə������ق��̒l�����߂ĕ\��
+//読み込んだ二つの整数値の大きい方と小さいほうの値を求めて表示
 #include <stdio.h>
 int main(void){
     int a,b;
-    printf("��̐����l����͂��Ă�������.");
-    printf("�܂��͐���a����͂��Ă�������:\n");
+    printf("二つの整数値を入力してください.");
+    printf("まずは整数aを入力してください:\n");
     scanf("%d",&a);
-    printf("���ɐ���b����͂��Ă�������:");
+    printf("次に整数bを入力してください:");
     scanf("%d",&b);
     int max,min;
     if (a>b){
@@ -13,7 +13,7 @@ int main(void){
     }else{
         max=b;min=a;
     }
-    printf("�傫�����̒l��%d�f�X",max);
-    printf("���������̒l��%d�f�X",min);
+    printf("大きい方の値は%dデス",max);
+    printf("小さい方の値は%dデス",min);
 
 }

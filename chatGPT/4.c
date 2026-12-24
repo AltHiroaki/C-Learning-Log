@@ -3,7 +3,7 @@
 int main() {
     int numbers[5];
     for(int i=0;i<5;i++){
-        printf("”š‚ğ“ü‚ê‚Ä‚ËI%d”Ô–Ú:",i+1);
+        printf("æ•°å­—ã‚’å…¥ã‚Œã¦ã­ï¼%dç•ªç›®:",i+1);
         scanf("%d",&numbers[i]);
         }
     for(int i=4;i>=0;i--){

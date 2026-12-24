@@ -4,7 +4,7 @@ int main(void){
     int i,j;
     for (i=0;i<3;i++){
         for(j=0;j<4;j++){
-        printf("%ds%d—ñ‚Ì”’l‚ð“ü—Í:",i+1,j+1);
+        printf("%dè¡Œ%dåˆ—ã®æ•°å€¤ã‚’å…¥åŠ›:",i+1,j+1);
         scanf("%d",&numbers[i][j]);
         }
     }
@@ -23,7 +23,7 @@ int main(void){
             }
         }
     }
-    printf("•½‹Ï’l‚Í%0.2f‚ÅA—v‘f‚ÌŒÂ”‚Í%d‚Å‚·B",ave,count);
+    printf("å¹³å‡å€¤ã¯%0.2fã§ã€è¦ç´ ã®å€‹æ•°ã¯%dã§ã™ã€‚",ave,count);
     return 0;
 
 }

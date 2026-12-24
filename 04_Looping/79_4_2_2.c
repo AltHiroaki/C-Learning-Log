@@ -1,9 +1,9 @@
 #include <stdio.h>
 int main(void){
     int a,b,sum=0,cnt=0;
-    printf("“ñ‚Â‚Ì®”‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢B");
-    printf("®”a:");scanf("%d",&a);    
-    printf("®”b:");scanf("%d",&b);
+    printf("äºŒã¤ã®æ•´æ•°ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚");
+    printf("æ•´æ•°a:");scanf("%d",&a);    
+    printf("æ•´æ•°b:");scanf("%d",&b);
     if(a>=b){
         do
         {
@@ -11,7 +11,7 @@ int main(void){
             b=b+1;
             cnt=cnt+1;
         } while (a>=b);
-        printf("%dˆÈã%dˆÈ‰º‚Ì’l‚Ì‡Œv’l‚Í%d‚Å‚·‚ ‚«",b-cnt,a,sum);
+        printf("%dä»¥ä¸Š%dä»¥ä¸‹ã®å€¤ã®åˆè¨ˆå€¤ã¯%dã§ã™ã‚ã",b-cnt,a,sum);
         
     }else{
         do
@@ -20,7 +20,7 @@ int main(void){
             a=a+1;
             cnt=cnt+1;
         } while (b>=a);
-        printf("%dˆÈã%dˆÈ‰º‚Ì’l‚Ì‡Œv’l‚Í%d‚Å‚·‚ ‚«",a-
+        printf("%dä»¥ä¸Š%dä»¥ä¸‹ã®å€¤ã®åˆè¨ˆå€¤ã¯%dã§ã™ã‚ã",a-
         cnt,b,sum);
         
     }
